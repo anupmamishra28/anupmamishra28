@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi , I am Anupma 👋
+ 🎓 B.Tech CSE AIML Student (1st Year) 
+💡 Interested in Artificial Intelligence & Machine Learning  
+🚀 Currently learning programming and building my skills 
 
 <!--
 **anupmamishra28/anupmamishra28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
